@@ -1,6 +1,6 @@
 #### Method 2: Enrich Maestro Prometheus Metrics With Dimensions
 
-**Scope:** This functionality is used for enriching a set metrics with the available dimensions that are created within Prometheus by netdata.
+**Scope:** This functionality is used for enriching a set metrics with the available dimensions that are created within Prometheus by netdata. Current method shows dependency at Method 1. 
 
 **REST - API:** <http://212.101.173.35/ocpu/library/Physiognomica/R/enrichMaestroPrometheusMetricsWithDimensions>
 
