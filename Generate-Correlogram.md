@@ -18,16 +18,22 @@ An example of such a call:
 ```
 curl 'http://212.101.173.35/ocpu/library/Physiognomica/R/getCorrelogram'  -d "prometheus_url='http://212.101.173.70:9090'&start='2018-11-16T15:00:30.781Z'&end='2018-11-16T16:00:10.781Z'&step='5m'&metrics_list=x0db39378abe230"
 ```
-The result of such a call is a set of urls that contail the result of the algorithm execution:
+The result of such a call is a set of urls that contain the result of the algorithm execution:
 ```
-/ocpu/tmp/x0c11a5af2e80e7/R/.val
-/ocpu/tmp/x0c11a5af2e80e7/R/getMaestroPrometheusMetrics
-/ocpu/tmp/x0c11a5af2e80e7/stdout
-/ocpu/tmp/x0c11a5af2e80e7/source
-/ocpu/tmp/x0c11a5af2e80e7/console
-/ocpu/tmp/x0c11a5af2e80e7/info
-/ocpu/tmp/x0c11a5af2e80e7/files/DESCRIPTION
+/ocpu/tmp/x00ff1e8379d055/R/.val
+/ocpu/tmp/x00ff1e8379d055/R/getCorrelogram
+/ocpu/tmp/x00ff1e8379d055/graphics/1
+/ocpu/tmp/x00ff1e8379d055/stdout
+/ocpu/tmp/x00ff1e8379d055/warnings
+/ocpu/tmp/x00ff1e8379d055/source
+/ocpu/tmp/x00ff1e8379d055/console
+/ocpu/tmp/x00ff1e8379d055/info
+/ocpu/tmp/x00ff1e8379d055/files/DESCRIPTION
+/ocpu/tmp/x00ff1e8379d055/files/metrics_appendix.csv
 ```
+At graphics/1 link can be found the generated image
+![correlogram Example](http://212.101.173.35/Physiognomica/correlogramExample.png)
+while at metrics_appendix.csv contains the mapping between the metrics friendly name and the short names that appear at the correlogram image
 
 
 
