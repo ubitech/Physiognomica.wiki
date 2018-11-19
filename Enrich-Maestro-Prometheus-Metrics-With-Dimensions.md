@@ -8,7 +8,7 @@
 
 **Parameter Explanation**
 
-**prometheus_url**: refers to the prometheus url where the graph metrics are exposed
+**prometheus_url**: refers to the prometheus url where the graph metrics are exposed  
 **MyData**: Refers to the opencpu Session ID from previous function call. This session is a container that holds resources created from a remote function/script call (RPC). In this case execution of the current method needs the prior execution of the Method 1 (note:name of parameter should change)
 
 An example of such a call:
@@ -26,6 +26,4 @@ The result of such a call is a set of urls that contain the result of the algori
 /ocpu/tmp/x0ec5d14e4079f5/files/DESCRIPTION
 ```
 
-
-curl 'http://212.101.173.35/ocpu/library/Physiognomica/R/enrichMaestroPrometheusMetricsWithDimensions'  -d "prometheus_url='http://212.101.173.70:9090'&MyData=x0c11a5af2e80e7"
 
