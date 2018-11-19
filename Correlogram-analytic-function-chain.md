@@ -6,7 +6,7 @@ Following, the interconnection between the dependent R functions is presented.
 For more detail regarding execution aspects, follow the relevant documentation pages:
 * [Method 1: Get Metrics from Maestro](https://github.com/ubitech/Physiognomica/wiki/Get-Metrics-from-Maestro)
 * [Method 2: Enrich Maestro Prometheus Metrics With Dimensions](https://github.com/ubitech/Physiognomica/wiki/Enrich-Maestro-Prometheus-Metrics-With-Dimensions)
-* [Method 3: GenerateCorrelogram](https://github.com/ubitech/Physiognomica/wiki/Generate-Correlogram)
+* [Method 3: Generate Correlogram](https://github.com/ubitech/Physiognomica/wiki/Generate-Correlogram)
  
 
 
