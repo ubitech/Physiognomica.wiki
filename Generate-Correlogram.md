@@ -20,19 +20,20 @@ curl 'http://212.101.173.35/ocpu/library/Physiognomica/R/getCorrelogram'  -d "pr
 ```
 The result of such a call is a set of urls that contain the result of the algorithm execution:
 ```
-/ocpu/tmp/x00ff1e8379d055/R/.val
-/ocpu/tmp/x00ff1e8379d055/R/getCorrelogram
-/ocpu/tmp/x00ff1e8379d055/graphics/1
-/ocpu/tmp/x00ff1e8379d055/stdout
-/ocpu/tmp/x00ff1e8379d055/warnings
-/ocpu/tmp/x00ff1e8379d055/source
-/ocpu/tmp/x00ff1e8379d055/console
-/ocpu/tmp/x00ff1e8379d055/info
-/ocpu/tmp/x00ff1e8379d055/files/DESCRIPTION
-/ocpu/tmp/x00ff1e8379d055/files/metrics_appendix.csv
+/ocpu/tmp/x0df737358e9173/R/.val
+/ocpu/tmp/x0df737358e9173/R/getCorrelogram
+/ocpu/tmp/x0df737358e9173/stdout
+/ocpu/tmp/x0df737358e9173/warnings
+/ocpu/tmp/x0df737358e9173/source
+/ocpu/tmp/x0df737358e9173/console
+/ocpu/tmp/x0df737358e9173/info
+/ocpu/tmp/x0df737358e9173/files/correlogram.svg
+/ocpu/tmp/x0df737358e9173/files/DESCRIPTION
+/ocpu/tmp/x0df737358e9173/files/metrics_appendix.csv
+
 ```
-At graphics/1 link can be found the generated image
-![correlogram Example](http://212.101.173.35/Physiognomica/correlogramExample.png)
+At correlogram.svg link can be found the generated image
+![correlogram Example](http://212.101.173.35/Physiognomica/correlogram.svg)
 while at metrics_appendix.csv contains the mapping between the metrics friendly name and the short names that appear at the correlogram image
 
 
