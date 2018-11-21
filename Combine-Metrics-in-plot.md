@@ -4,7 +4,7 @@
 
 **REST - API:** <http://212.101.173.35/ocpu/library/Physiognomica/R/combinePrometheusMetrics_chained_with_correlogram>
 
-**POST parameters :** prometheus_url, start, end, step, metrics_list
+**POST parameters :** prometheus_url, start, end, step, metrics_appendix,profiling_type,return_type
 
 **Parameter Explanation**
 
