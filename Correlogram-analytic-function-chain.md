@@ -1,7 +1,7 @@
 The "Correlogram analytic function chain" combines the sequencial execution of three methods of the Physiognomica analytic package.  
 Following, the interconnection between the dependent R functions is presented.
 
-![Analytic Function Chain](http://212.101.173.35/Physiognomica/correlogramfunctionchain.png)
+![Analytic Function Chain](http://212.101.173.35/Physiognomica/correlogramfunctionchain1.png)
 
 For more detail regarding execution aspects, follow the relevant documentation pages:
 * [Method 1: Get Metrics from Maestro](https://github.com/ubitech/Physiognomica/wiki/Get-Metrics-from-Maestro)
