@@ -11,4 +11,4 @@ Following are presented some analysis results.
 | ------------- | ------------- | ------------- |
 | correlogram | generation of  correlogram with all high significant (positive and negative) correlation between the retrieved metrics from prometheus for a spesific application graph | [[https://github.com/ubitech/Physiognomica/blob/master/images/correlogram.png]] |
 | chord diagram | generation of  chord diagram with all high significant (positive and negative) correlation between the retrieved metrics from prometheus for a spesific application graph | [[https://github.com/ubitech/Physiognomica/blob/master/images/mychordExample.png]]|
-| linear regression |calculation and representation of the linear or multilinear regression model for two or more aplication graph metrics |[https://github.com/ubitech/Physiognomica/blob/master/images/resourceefficiency.png]]||
+| linear regression |calculation and representation of the linear or multilinear regression model for two or more aplication graph metrics |[[https://github.com/ubitech/Physiognomica/blob/master/images/resourceefficiency.png]]||
